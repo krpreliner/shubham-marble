@@ -7,7 +7,16 @@ const Hero = () => {
   return (
     <section className="hero" id="home">
       <div className="hero-bg">
-        <img src="/images/hero_bg_1783332525791.png" alt="Luxury Marble Interior" />
+        <video 
+          className="hero-video"
+          autoPlay 
+          muted 
+          loop 
+          playsInline 
+          preload="metadata"
+        >
+          <source src="/videos/istockphoto-2197660565-640_adpp_is.mp4" type="video/mp4" />
+        </video>
         <div className="hero-overlay"></div>
       </div>
       
@@ -28,8 +37,8 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.4 }}
           >
-            Transform Spaces with <br/>
-            <span className="text-accent">Timeless Luxury</span>
+            Luxury Marble & Tiles for <br/>
+            <span className="text-accent">Timeless Spaces</span>
           </motion.h1>
           
           <motion.p 
@@ -38,7 +47,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
-            Premium Marble, Granite, Tiles & Stone Solutions Crafted for Luxury Homes, Villas, Hotels and Commercial Projects.
+            Premium Italian, Imported & Indian Marble Collection Crafted to Elevate Every Home and Commercial Project.
           </motion.p>
           
           <motion.div 
@@ -51,7 +60,7 @@ const Hero = () => {
               Explore Collection <ArrowRight size={18} style={{ marginLeft: '8px' }} />
             </a>
             <a href="#contact" className="btn btn-outline-white hero-btn">
-              Get Quote <FileText size={18} style={{ marginLeft: '8px' }} />
+              Get Free Consultation <FileText size={18} style={{ marginLeft: '8px' }} />
             </a>
           </motion.div>
         </div>
