@@ -1,14 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Palette, MapPin, MousePointer2, Truck, Wrench } from 'lucide-react';
+import { Search, MessageSquare, CheckCircle, Truck, Wrench } from 'lucide-react';
 import './Process.css';
 
 const steps = [
-  { id: 1, title: 'Choose Design', desc: 'Browse our extensive online collection.', icon: <Palette size={28} /> },
-  { id: 2, title: 'Visit Showroom', desc: 'Experience the quality in person.', icon: <MapPin size={28} /> },
-  { id: 3, title: 'Select Material', desc: 'Finalize your premium stone.', icon: <MousePointer2 size={28} /> },
-  { id: 4, title: 'Delivery', desc: 'Safe delivery to your doorstep.', icon: <Truck size={28} /> },
-  { id: 5, title: 'Installation Guide', desc: 'Expert tips for perfect laying.', icon: <Wrench size={28} /> },
+  { id: 1, title: 'Choose Marble', desc: 'Browse our massive inventory of premium stones.', icon: <Search size={28} /> },
+  { id: 2, title: 'Get Expert Consultation', desc: 'Discuss your project needs with our specialists.', icon: <MessageSquare size={28} /> },
+  { id: 3, title: 'Finalize Design', desc: 'Confirm selections and receive an exact quote.', icon: <CheckCircle size={28} /> },
+  { id: 4, title: 'Delivery', desc: 'Safe and secure transport to your project site.', icon: <Truck size={28} /> },
+  { id: 5, title: 'Professional Installation', desc: 'Expert laying by our trained craftsmen.', icon: <Wrench size={28} /> },
 ];
 
 const Process = () => {

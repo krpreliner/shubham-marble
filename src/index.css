@@ -2,13 +2,15 @@
 
 :root {
   /* Color Palette */
-  --color-primary: #111111;
-  --color-secondary: #f4f4f4;
-  --color-accent: #d4af37; /* Subtle Gold */
-  --color-dark-grey: #222222;
+  --color-primary: #1A1A1A; /* Premium Black */
+  --color-secondary: #EAE0C8; /* Sandstone */
+  --color-accent: #D4AF37; /* Gold */
+  --color-dark-grey: #333333;
   --color-mid-grey: #666666;
   --color-light-grey: #e0e0e0;
   --color-white: #ffffff;
+  --color-beige: #F5F5DC; /* Warm Beige */
+  --color-surface: #FAFAFA; /* Subtle Off-white */
 
   /* Typography */
   --font-heading: 'Playfair Display', serif;
@@ -99,11 +101,11 @@ img {
 }
 
 .section-dark {
-  background-color: var(--color-primary);
-  color: var(--color-white);
+  background-color: var(--color-surface); /* Replaced dark section with off-white for luxury feel */
+  color: var(--color-primary);
 }
 .section-dark h1, .section-dark h2, .section-dark h3, .section-dark h4 {
-  color: var(--color-white);
+  color: var(--color-primary);
 }
 
 .grid {
@@ -126,10 +128,10 @@ img {
 }
 
 .glass-dark {
-  background: rgba(17, 17, 17, 0.7);
+  background: rgba(255, 255, 255, 0.85); /* Changed dark glass to light glass */
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 /* Buttons */
@@ -145,7 +147,7 @@ img {
   transition: var(--transition-smooth);
   cursor: pointer;
   border: none;
-  border-radius: 4px;
+  border-radius: 2px;
 }
 
 .btn-primary {
@@ -153,7 +155,8 @@ img {
   color: var(--color-white);
 }
 .btn-primary:hover {
-  background-color: var(--color-dark-grey);
+  background-color: var(--color-accent);
+  color: var(--color-white);
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
 }

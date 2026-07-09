@@ -4,14 +4,14 @@ import { Star, Quote } from 'lucide-react';
 import './Reviews.css';
 
 const reviews = [
-  { id: 1, name: 'Rajesh Sharma', role: 'Architect', text: 'Shubham Marble provided the finest Italian marble for our luxury villa project. Their quality and service are unmatched.' },
-  { id: 2, name: 'Priya Patel', role: 'Homeowner', text: 'Transformed my kitchen and bathrooms with their premium tiles. Highly recommend them for anyone looking for luxury finishes.' },
-  { id: 3, name: 'Amit Desai', role: 'Interior Designer', text: 'My go-to place for premium stone. Their collection is vast and the pricing is very genuine compared to others.' },
+  { id: 1, name: 'Rajesh Sharma', role: 'Customer', text: 'Excellent quality marble and genuine pricing. Their collection is one of the best in the city.' },
+  { id: 2, name: 'Amit Patel', role: 'Customer', text: 'Beautiful Italian marble for my villa. Delivery was on time.' },
+  { id: 3, name: 'Neha Gupta', role: 'Customer', text: 'Very cooperative staff with premium collection.' },
 ];
 
 const Reviews = () => {
   return (
-    <section className="section reviews">
+    <section className="section reviews section-dark" id="testimonials">
       <div className="container">
         <div className="text-center mb-xl">
           <h4 className="section-subtitle text-accent">Testimonials</h4>

@@ -14,7 +14,7 @@ const About = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <img src="/images/project_hotel_lobby_1783332586103.png" alt="Shubham Marble Experience" className="about-image" />
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18efc2297?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Shubham Marble Showroom" className="about-image" />
           <div className="experience-badge glass-dark">
             <span className="years">10+</span>
             <span className="text">Years of<br/>Excellence</span>
@@ -29,9 +29,9 @@ const About = () => {
           transition={{ duration: 0.8 }}
         >
           <h4 className="text-accent section-subtitle">About Us</h4>
-          <h2 className="heading-lg about-title">Crafting Luxury Spaces with Premium Stone</h2>
+          <h2 className="heading-lg about-title">Crafting Elegant Spaces Since Years</h2>
           <p className="body-lg text-grey about-text">
-            At Shubham Marble, we believe that every space deserves the touch of timeless elegance. For over a decade, we have been the trusted choice for architects, interior designers, and homeowners seeking the highest quality marble, granite, and tiles.
+            Shubham Marble is your trusted destination for premium marble, granite, tiles and stone solutions. We help homeowners, architects, builders and interior designers create timeless interiors using carefully selected natural stones sourced from India's finest quarries and trusted international suppliers.
           </p>
           <ul className="about-features">
             <li><CheckCircle className="text-accent" size={20} /> Handpicked Premium Quality</li>

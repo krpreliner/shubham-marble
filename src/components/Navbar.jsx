@@ -28,10 +28,16 @@ const Navbar = () => {
         </a>
 
         <nav className={`nav-links ${isMobileMenuOpen ? 'open' : ''}`}>
-          <a href="#about" onClick={() => setIsMobileMenuOpen(false)}>About Us</a>
-          <a href="#collection" onClick={() => setIsMobileMenuOpen(false)}>Collection</a>
-          <a href="#products" onClick={() => setIsMobileMenuOpen(false)}>Products</a>
+          <a href="#home" onClick={() => setIsMobileMenuOpen(false)}>Home</a>
+          <a href="#about" onClick={() => setIsMobileMenuOpen(false)}>About</a>
+          <a href="#collection" onClick={() => setIsMobileMenuOpen(false)}>Marble</a>
+          <a href="#granite" onClick={() => setIsMobileMenuOpen(false)}>Granite</a>
+          <a href="#tiles" onClick={() => setIsMobileMenuOpen(false)}>Tiles</a>
+          <a href="#projects" onClick={() => setIsMobileMenuOpen(false)}>Projects</a>
           <a href="#gallery" onClick={() => setIsMobileMenuOpen(false)}>Gallery</a>
+          <a href="#why-choose-us" onClick={() => setIsMobileMenuOpen(false)}>Why Us</a>
+          <a href="#testimonials" onClick={() => setIsMobileMenuOpen(false)}>Reviews</a>
+          <a href="#faq" onClick={() => setIsMobileMenuOpen(false)}>FAQs</a>
           <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>Contact</a>
         </nav>
 

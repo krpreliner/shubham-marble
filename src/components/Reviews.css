@@ -1,6 +1,6 @@
 .reviews {
   background-color: var(--color-secondary);
-  background-image: url('/images/hero_bg_1783332525791.png');
+  background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -27,7 +27,7 @@
 
 .review-card {
   padding: 3rem 2rem;
-  border-radius: 12px;
+  border-radius: 2px;
   background: rgba(255, 255, 255, 0.6);
   border: 1px solid rgba(255, 255, 255, 0.8);
   position: relative;

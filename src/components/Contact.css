@@ -1,16 +1,6 @@
 .contact {
-  background-color: var(--color-primary);
-  background-image: url('/images/product_granite_1783332546714.png');
-  background-size: cover;
-  background-position: center;
+  background-color: var(--color-white);
   position: relative;
-}
-
-.contact::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: rgba(17, 17, 17, 0.85);
 }
 
 .contact-wrapper {
@@ -18,17 +8,21 @@
   z-index: 1;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  border-radius: 16px;
+  border-radius: 2px;
   overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(0,0,0,0.05);
 }
 
 .contact-info {
   padding: 4rem;
+  background-color: var(--color-white);
 }
 
 .mb-2 { margin-bottom: 1rem; }
 .mb-4 { margin-bottom: 2rem; }
-.text-light-grey { color: var(--color-light-grey); }
+.mt-lg { margin-top: 2rem; }
+.mt-xl { margin-top: 4rem; }
 
 .info-list {
   display: flex;
@@ -43,13 +37,14 @@
 }
 
 .info-title {
-  color: var(--color-white);
+  color: var(--color-primary);
   font-size: 1.125rem;
   margin-bottom: 0.25rem;
+  font-weight: 600;
 }
 
 .contact-form-wrapper {
-  background-color: var(--color-dark-grey);
+  background-color: var(--color-surface);
   padding: 4rem;
 }
 
@@ -64,10 +59,10 @@
 .form-group textarea {
   width: 100%;
   padding: 1rem 1.25rem;
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
-  color: var(--color-white);
+  background-color: var(--color-white);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 2px;
+  color: var(--color-primary);
   font-family: var(--font-body);
   font-size: 1rem;
   transition: var(--transition-fast);
@@ -78,16 +73,22 @@
 .form-group textarea:focus {
   outline: none;
   border-color: var(--color-accent);
-  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 1px var(--color-accent);
 }
 
 .form-group select option {
-  background-color: var(--color-dark-grey);
-  color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-primary);
 }
 
 .w-100 {
   width: 100%;
+}
+
+.map-container {
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
 }
 
 @media (max-width: 992px) {

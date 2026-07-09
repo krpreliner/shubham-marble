@@ -26,20 +26,22 @@ const Footer = () => {
           <div className="footer-col">
             <h4 className="footer-title">Quick Links</h4>
             <ul className="footer-links">
-              <li><a href="#about">About Us</a></li>
-              <li><a href="#collection">Collection</a></li>
-              <li><a href="#gallery">Project Gallery</a></li>
-              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#collection">Collections</a></li>
+              <li><a href="#gallery">Projects</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="https://maps.google.com" target="_blank" rel="noreferrer">Google Maps</a></li>
             </ul>
           </div>
           
           <div className="footer-col">
             <h4 className="footer-title">Our Products</h4>
             <ul className="footer-links">
-              <li><a href="#products">Italian Marble</a></li>
-              <li><a href="#products">Premium Granite</a></li>
-              <li><a href="#products">Designer Tiles</a></li>
-              <li><a href="#products">Elevation Stones</a></li>
+              <li><a href="#collection">Indian Marble</a></li>
+              <li><a href="#collection">Italian Marble</a></li>
+              <li><a href="#collection">Granite</a></li>
+              <li><a href="#collection">Designer Tiles</a></li>
             </ul>
           </div>
           

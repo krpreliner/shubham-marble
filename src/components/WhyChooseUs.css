@@ -11,7 +11,7 @@
 .reason-card {
   padding: 2.5rem 2rem;
   background-color: var(--color-secondary);
-  border-radius: 12px;
+  border-radius: 2px;
   text-align: center;
   transition: var(--transition-smooth);
 }

@@ -1,5 +1,5 @@
 .gallery {
-  background-color: var(--color-primary);
+  background-color: var(--color-white);
 }
 
 .masonry-grid {
@@ -11,7 +11,7 @@
 
 .masonry-item {
   position: relative;
-  border-radius: 8px;
+  border-radius: 2px;
   overflow: hidden;
   cursor: pointer;
 }

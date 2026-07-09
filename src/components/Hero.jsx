@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, FileText } from 'lucide-react';
+import { ArrowRight, FileText, CheckCircle } from 'lucide-react';
 import './Hero.css';
 
 const Hero = () => {
@@ -37,8 +37,8 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.4 }}
           >
-            Luxury Marble & Tiles for <br/>
-            <span className="text-accent">Timeless Spaces</span>
+            Transform Every Space with <br/>
+            <span className="text-accent">Premium Marble & Tiles</span>
           </motion.h1>
           
           <motion.p 
@@ -47,7 +47,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
-            Premium Italian, Imported & Indian Marble Collection Crafted to Elevate Every Home and Commercial Project.
+            Discover India's finest collection of Italian Marble, Indian Marble, Granite, Quartz and Designer Tiles for homes, villas, hotels and commercial projects.
           </motion.p>
           
           <motion.div 
@@ -60,8 +60,20 @@ const Hero = () => {
               Explore Collection <ArrowRight size={18} style={{ marginLeft: '8px' }} />
             </a>
             <a href="#contact" className="btn btn-outline-white hero-btn">
-              Get Free Consultation <FileText size={18} style={{ marginLeft: '8px' }} />
+              Get Free Quote <FileText size={18} style={{ marginLeft: '8px' }} />
             </a>
+          </motion.div>
+
+          <motion.div 
+            className="hero-badges"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 1 }}
+          >
+            <div className="badge"><CheckCircle size={16} className="text-accent" /> <span>Premium Quality</span></div>
+            <div className="badge"><CheckCircle size={16} className="text-accent" /> <span>Best Market Price</span></div>
+            <div className="badge"><CheckCircle size={16} className="text-accent" /> <span>Expert Installation Support</span></div>
+            <div className="badge"><CheckCircle size={16} className="text-accent" /> <span>Pan India Supply</span></div>
           </motion.div>
         </div>
       </div>
