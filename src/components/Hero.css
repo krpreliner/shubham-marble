@@ -6,6 +6,7 @@
   align-items: center;
   overflow: hidden;
   color: var(--color-white);
+  padding-top: 100px;
 }
 
 .hero-bg {
