@@ -14,7 +14,7 @@ const About = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <img src="https://images.unsplash.com/photo-1600566753086-00f18efc2297?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Shubham Marble Showroom" className="about-image" />
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Shubham Marble Showroom" className="about-image" />
           <div className="experience-badge glass-dark">
             <span className="years">10+</span>
             <span className="text">Years of<br/>Excellence</span>
